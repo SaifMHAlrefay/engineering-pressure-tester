@@ -1,0 +1,21 @@
+# Sources
+
+- NASA, NPR 7123.1 (Systems Engineering Processes and Requirements), Appendix G — life-cycle review entrance and success criteria; NASA Systems Engineering Handbook (SP-2007-6105 and later revisions).
+- AIAG & VDA, *FMEA Handbook* (2019) — seven-step approach and Action Priority (the skill uses its own simplified severity-first table, not the handbook's).
+- IEC 61882, *Hazard and operability studies (HAZOP) — Application guide*.
+- UK Ministry of Defence, *Red Teaming Handbook*, 3rd edition (2021); US Army University of Foreign Military and Cultural Studies, *Red Team Handbook*.
+- Klein, G. (2007). Performing a project premortem. *Harvard Business Review*, September 2007; Mitchell, D., Russo, J. E., & Pennington, N. (1989). Back to the future: temporal perspective in the explanation of events. *Journal of Behavioral Decision Making*, 2(1).
+- Software Engineering Institute — Architecture Tradeoff Analysis Method (ATAM) technical reports.
+- AWS Well-Architected Framework (six pillars).
+- SAVE International — Value Methodology Standard (job plan).
+- Toyota DRBFM / GD³ (Tatsuhiko Yoshimura) — Lean Enterprise Institute articles.
+- Amazon "Working Backwards" (PR/FAQ) and Jeff Bezos's 2017 shareholder letter (memo reading).
+- ISO 31000:2018 *Risk management — Guidelines*; ISO 14971:2019 (risk control option order).
+- Flyvbjerg, B. — reference class forecasting and cost-overrun research (e.g. "What You Should Know About Megaprojects and Why", 2014).
+- Edmondson, A. (1999). Psychological safety and learning behavior in work teams. *Administrative Science Quarterly*, 44(2).
+- Report of the Presidential Commission on the Space Shuttle Challenger Accident (Rogers Commission, 1986).
+- National Bureau of Standards (1982) investigation of the Kansas City Hyatt Regency walkway collapse.
+- US House Committee on Transportation and Infrastructure (2020) final report on the Boeing 737 MAX.
+- Dubai Law No. 12 of 2020 concerning contracts and warehouse management in the Government of Dubai (Dubai Legislation Portal).
+- UAE Fire and Life Safety Code of Practice (2018 edition); Dubai Building Code (2021).
+- Anthropic, Agent Skills best practices (progressive disclosure, descriptions, scripts).
